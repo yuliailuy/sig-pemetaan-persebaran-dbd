@@ -418,7 +418,7 @@ Berikut endpoint yang tersedia berdasarkan implementasi backend project.
 | No. | Nama | NPM | Tanggung Jawab |
 |---|---|---|---|
 | 1 | Chayyarra Igda P | 2417051063 | Data Spasial dan QGIS |
-| 2 | Karina Aini | Menyesuaikan data kelompok | Backend dan Database |
+| 2 | Karina Aini | 2417051063 | Backend dan Database |
 | 3 | Yulia Nuritnasari | 2457051008 | Frontend WebGIS |
 
 ---
