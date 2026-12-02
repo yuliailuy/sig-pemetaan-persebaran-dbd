@@ -2,7 +2,7 @@
 
 Aplikasi **Sistem Informasi Geografis (SIG) & Full-Stack WebGIS** untuk pemetaan, analisis spasial, dan pemantauan dinamis risiko Demam Berdarah Dengue (DBD) pada **20 Kecamatan di Kota Bandar Lampung**.
 
-> **Link Hosting Publik:** `[TEMPEL LINK VERCEL / RENDER DI SINI SETELAH DEPLOY]`
+> **Link Hosting Publik:** https://sig-pemetaan-persebaran-dbd.vercel.app/
 
 ---
 
@@ -81,6 +81,10 @@ K-10 SIG/
 │   └── schema_and_data.sql    # DDL PostgreSQL + Fungsi hitung_jarak_meter + Seed Data
 ├── data_raw/                  # Salinan data mentah asli (SHP, CSV, GeoJSONL)
 ├── geojson/                   # Layer bersih EPSG:4326 & hasil_analisis_dbd.csv
+├── mcp-sig/
+│   ├── package.json           # Dependensi MCP Server SIG (@modelcontextprotocol/sdk)
+│   ├── server.js              # MCP Server SIG (stdio) terhubung PostgreSQL & Turf.js
+│   └── mcp.example.json       # Contoh konfigurasi mcpServers untuk AI client
 ├── public/
 │   ├── css/style.css          # Desain Map-First Glassmorphism UI
 │   ├── js/app.js              # Logika Leaflet, Time Slider P5, Chart.js, Query & CRUD
@@ -144,3 +148,38 @@ K-10 SIG/
    - `PG_SSL` = `true`
 4. Klik **Deploy**. File `vercel.json` otomatis mengarahkan `/api/*` ke `api/index.js` dan file statis ke `public/`.
 5. Uji endpoint `/api/health` dan `/api/bootstrap` pada domain Vercel Anda, lalu tempel link publiknya di bagian atas `README.md`.
+
+---
+
+## 8. Integrasi MCP SIG (`mcp-sig/`)
+
+Proyek ini dilengkapi **MCP Server SIG** (`mcp-sig/server.js`) berbasis `@modelcontextprotocol/sdk` (transport `stdio`) yang terhubung langsung ke database PostgreSQL dan modul spasial `api/spatial.js`.
+
+1. **Instalasi dependensi MCP SIG:**
+   ```bash
+   cd mcp-sig
+   npm install
+   ```
+2. **Menjalankan / menguji MCP Server:**
+   ```bash
+   npm run mcp
+   ```
+3. **Tools MCP yang tersedia:**
+   - `get_status_sig` — cek koneksi PostgreSQL & ringkasan jumlah fitur.
+   - `get_risiko_kecamatan` — ambil skor & kelas risiko DBD per kecamatan.
+   - `get_tren_dbd` — ambil data runtun waktu kasus DBD & Incidence Rate (P5).
+   - `query_radius_spasial` — query SQL `hitung_jarak_meter` & Point-in-Polygon.
+   - `hitung_buffer_zonasi` — hitung union buffer Turf.js (TPS / Faskes) & cakupan kecamatan.
+   - `tambah_titik_sig` — tambah titik TPS/Faskes ke PostgreSQL dengan deteksi kecamatan & hitung ulang skor otomatis.
+   - `reset_simulasi_sig` — reset data simulasi uji (`is_simulasi = TRUE`) ke baseline 2019–2023.
+4. **Contoh konfigurasi AI Client (`mcp-sig/mcp.example.json`):**
+   ```json
+   {
+     "mcpServers": {
+       "sig-dbd-bandarlampung": {
+         "command": "node",
+         "args": ["d:/SEMES 5/K-10 SIG/mcp-sig/server.js"]
+       }
+     }
+   }
+   ```

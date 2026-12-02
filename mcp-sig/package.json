@@ -1,0 +1,15 @@
+{
+  "name": "k10-sig-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP Server SIG Pemetaan Risiko DBD Kota Bandar Lampung (PostgreSQL + Turf.js)",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.2"
+  }
+}

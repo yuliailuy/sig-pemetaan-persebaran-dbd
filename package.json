@@ -6,8 +6,9 @@
   "scripts": {
     "start": "node server.js",
     "dev": "node server.js",
+    "mcp": "node mcp-sig/server.js",
     "build:sql": "node database/build_sql.js",
-    "check": "node --check server.js && node --check api/index.js && node --check database/build_sql.js && node --check public/js/app.js"
+    "check": "node --check server.js && node --check api/index.js && node --check database/build_sql.js && node --check public/js/app.js && node --check mcp-sig/server.js"
   },
   "dependencies": {
     "@turf/area": "^6.5.0",

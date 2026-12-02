@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sig-dbd-bandarlampung": {
+      "command": "node",
+      "args": ["d:/SEMES 5/K-10 SIG/mcp-sig/server.js"]
+    }
+  }
+}

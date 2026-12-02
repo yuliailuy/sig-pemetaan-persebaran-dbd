@@ -5,6 +5,23 @@
 
 
 const BASEMAPS = {
+  positron_nolabels: L.tileLayer(
+    'https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png',
+    {
+      attribution: '&copy; OpenStreetMap contributors &copy; CARTO',
+      subdomains: 'abcd',
+      maxZoom: 20,
+    }
+  ),
+
+  esri_gray: L.tileLayer(
+    'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}',
+    {
+      attribution: '&copy; Esri World Light Gray Canvas',
+      maxZoom: 16,
+    }
+  ),
+
   osm: L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
     attribution: '&copy; OpenStreetMap contributors',
     maxZoom: 19,
@@ -30,7 +47,7 @@ const KATEGORI_OPTIONS = {
 
 const state = {
   map: null,
-  activeBasemapKey: 'osm',
+  activeBasemapKey: 'positron_nolabels',
   mode: 'P4', // P1, P2, P3, P4, P5
   p3Variant: 'kepadatan', // kepadatan | kasus_prop | both
   p5Indicator: 'ir_per_100rb', // ir_per_100rb | kasus_dbd | kepadatan_penduduk
@@ -130,10 +147,10 @@ function getKecAggregate(kodeKec) {
 }
 
 function colorForRisk(kelas) {
-  if (kelas === 'Sangat Tinggi') return '#dc2626';
-  if (kelas === 'Tinggi') return '#fb923c';
-  if (kelas === 'Sedang') return '#fde047';
-  return '#16a34a';
+  if (kelas === 'Sangat Tinggi') return '#bd0026';
+  if (kelas === 'Tinggi') return '#fd8d3c';
+  if (kelas === 'Sedang') return '#fecc5c';
+  return '#ffffb2';
 }
 
 function colorForDensity(val) {
@@ -382,17 +399,35 @@ function renderAllMapLayers() {
         }
       }
 
+      const baseStrokeColor = state.selectedKecCode === kec.kode_kec ? '#0f172a' : '#334155';
+      const baseWeight = state.selectedKecCode === kec.kode_kec ? 2.5 : 1.2;
       const geoLayer = L.geoJSON(
         { type: 'Feature', geometry: kec.geom_geojson, properties: kec },
         {
           style: {
-            color: state.selectedKecCode === kec.kode_kec ? '#0f172a' : '#334155',
-            weight: state.selectedKecCode === kec.kode_kec ? 2.5 : 1.2,
+            color: baseStrokeColor,
+            weight: baseWeight,
             fillColor,
             fillOpacity,
           },
         }
       );
+
+      geoLayer.on('mouseover', () => {
+        geoLayer.setStyle({
+          color: '#0f172a',
+          weight: 2.5,
+          fillOpacity: Math.min(0.88, fillOpacity + 0.12),
+        });
+      });
+
+      geoLayer.on('mouseout', () => {
+        geoLayer.setStyle({
+          color: baseStrokeColor,
+          weight: baseWeight,
+          fillOpacity,
+        });
+      });
 
       geoLayer.on('click', (ev) => {
         if (state.radiusMode || state.pickCoordMode) return;
@@ -667,10 +702,10 @@ function updateLegend() {
   } else if (state.mode === 'P4') {
     title.textContent = 'Legenda — P4 Risiko DBD Komposit';
     html += `
-      <div class="legend-item"><span class="legend-swatch" style="background:#16a34a"></span> Rendah (&lt; 2,00)</div>
-      <div class="legend-item"><span class="legend-swatch" style="background:#fde047"></span> Sedang (2,00 – 2,39)</div>
-      <div class="legend-item"><span class="legend-swatch" style="background:#fb923c"></span> Tinggi (2,40 – 2,74)</div>
-      <div class="legend-item"><span class="legend-swatch" style="background:#dc2626"></span> Sangat Tinggi (&ge; 2,75)</div>
+      <div class="legend-item"><span class="legend-swatch" style="background:#ffffb2"></span> Rendah (&lt; 2,00)</div>
+      <div class="legend-item"><span class="legend-swatch" style="background:#fecc5c"></span> Sedang (2,00 – 2,39)</div>
+      <div class="legend-item"><span class="legend-swatch" style="background:#fd8d3c"></span> Tinggi (2,40 – 2,74)</div>
+      <div class="legend-item"><span class="legend-swatch" style="background:#bd0026"></span> Sangat Tinggi (&ge; 2,75)</div>
     `;
   } else if (state.mode === 'P5') {
     title.textContent = `Legenda — P5 Dinamis (${activePeriode})`;
@@ -843,7 +878,7 @@ function openDetailDrawer(kodeKec) {
   const badge = $('drawerRiskBadge');
   badge.textContent = `${kec.kelas_risiko} (${kec.skor_risiko})`;
   badge.style.background = colorForRisk(kec.kelas_risiko);
-  badge.style.color = kec.kelas_risiko === 'Sedang' ? '#0f172a' : '#ffffff';
+  badge.style.color = kec.kelas_risiko === 'Sangat Tinggi' ? '#ffffff' : '#0f172a';
 
   $('drawerTitle').textContent = `Kec. ${kec.nama_kec}`;
 

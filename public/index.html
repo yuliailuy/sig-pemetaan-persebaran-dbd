@@ -34,6 +34,8 @@
 
     <div class="topbar-actions">
       <select id="basemapSelect" class="select-compact" aria-label="Pilih Basemap">
+        <option value="positron_nolabels" selected>Positron (Polos)</option>
+        <option value="esri_gray">Esri Gray (Polos)</option>
         <option value="osm">OpenStreetMap</option>
         <option value="satellite">Esri Satelit</option>
       </select>
@@ -126,7 +128,7 @@
             <span>Buffer Dampak TPA Bakung (3 km)</span>
           </label>
           <label class="toggle-row">
-            <input type="checkbox" id="chkLabels" checked />
+            <input type="checkbox" id="chkLabels" />
             <span>Label Nama Kecamatan</span>
           </label>
         </div>
