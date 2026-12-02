@@ -3,7 +3,7 @@
 
 Aplikasi Sistem Informasi Geografis (SIG) berbasis WebGIS untuk pemetaan persebaran kasus Demam Berdarah Dengue (DBD), analisis faktor lingkungan, serta visualisasi tingkat risiko DBD di 20 kecamatan Kota Bandar Lampung. Project ini mengintegrasikan pengolahan data spasial menggunakan QGIS dengan aplikasi WebGIS berbasis Leaflet, Node.js, Express, dan PostgreSQL.
 
-> **Link Hosting:** Belum tersedia (dapat ditambahkan setelah proses deployment).
+> **Link Hosting:** (https://sig-pemetaan-persebaran-dbd.vercel.app/).
 
 ---
 
