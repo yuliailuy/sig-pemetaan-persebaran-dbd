@@ -1,0 +1,27 @@
+{
+"type": "FeatureCollection",
+"name": "centroid_dbd",
+"xy_coordinate_resolution": 1e-06,
+"features": [
+{"type":"Feature","properties":{"NAMOBJ":"BUMIWARAS","Kecamatan":"Bumi Waras","total_dbd_2019_2023":160,"rata2_dbd":32.0,"rata2_ir":50.66},"geometry":{"type":"Point","coordinates":[105.285865,-5.441017]}},
+{"type":"Feature","properties":{"NAMOBJ":"ENGGAL","Kecamatan":"Enggal","total_dbd_2019_2023":85,"rata2_dbd":17.0,"rata2_ir":58.86},"geometry":{"type":"Point","coordinates":[105.262243,-5.420017]}},
+{"type":"Feature","properties":{"NAMOBJ":"KEDAMAIAN","Kecamatan":"Kedamaian","total_dbd_2019_2023":170,"rata2_dbd":34.0,"rata2_ir":58.56},"geometry":{"type":"Point","coordinates":[105.28125,-5.411864]}},
+{"type":"Feature","properties":{"NAMOBJ":"KEDATON","Kecamatan":"Kedaton","total_dbd_2019_2023":208,"rata2_dbd":41.6,"rata2_ir":73.71},"geometry":{"type":"Point","coordinates":[105.258666,-5.391599]}},
+{"type":"Feature","properties":{"NAMOBJ":"KEMILING","Kecamatan":"Kemiling","total_dbd_2019_2023":537,"rata2_dbd":107.4,"rata2_ir":125.61},"geometry":{"type":"Point","coordinates":[105.203886,-5.400477]}},
+{"type":"Feature","properties":{"NAMOBJ":"LABUHANRATU","Kecamatan":"Labuhan Ratu","total_dbd_2019_2023":164,"rata2_dbd":32.8,"rata2_ir":64.72},"geometry":{"type":"Point","coordinates":[105.260825,-5.371605]}},
+{"type":"Feature","properties":{"NAMOBJ":"LANGKAPURA","Kecamatan":"Langkapura","total_dbd_2019_2023":119,"rata2_dbd":23.8,"rata2_ir":56.72},"geometry":{"type":"Point","coordinates":[105.231077,-5.390774]}},
+{"type":"Feature","properties":{"NAMOBJ":"PANJANG","Kecamatan":"Panjang","total_dbd_2019_2023":205,"rata2_dbd":41.0,"rata2_ir":50.28},"geometry":{"type":"Point","coordinates":[105.323689,-5.471349]}},
+{"type":"Feature","properties":{"NAMOBJ":"RAJABASA","Kecamatan":"Rajabasa","total_dbd_2019_2023":405,"rata2_dbd":81.0,"rata2_ir":142.27},"geometry":{"type":"Point","coordinates":[105.243819,-5.354875]}},
+{"type":"Feature","properties":{"NAMOBJ":"SUKABUMI","Kecamatan":"Sukabumi","total_dbd_2019_2023":392,"rata2_dbd":78.4,"rata2_ir":108.96},"geometry":{"type":"Point","coordinates":[105.316643,-5.42539]}},
+{"type":"Feature","properties":{"NAMOBJ":"SUKARAME","Kecamatan":"Sukarame","total_dbd_2019_2023":468,"rata2_dbd":93.6,"rata2_ir":140.23},"geometry":{"type":"Point","coordinates":[105.298421,-5.378099]}},
+{"type":"Feature","properties":{"NAMOBJ":"TANJUNGKARANG BARAT","Kecamatan":"Tanjung Karang Barat","total_dbd_2019_2023":227,"rata2_dbd":45.4,"rata2_ir":68.85},"geometry":{"type":"Point","coordinates":[105.237881,-5.408807]}},
+{"type":"Feature","properties":{"NAMOBJ":"TANJUNGKARANG PUSAT","Kecamatan":"Tanjung Karang Pusat","total_dbd_2019_2023":187,"rata2_dbd":37.4,"rata2_ir":66.89},"geometry":{"type":"Point","coordinates":[105.247814,-5.415168]}},
+{"type":"Feature","properties":{"NAMOBJ":"TANJUNGKARANG TIMUR","Kecamatan":"Tanjung Karang Timur","total_dbd_2019_2023":155,"rata2_dbd":31.0,"rata2_ir":72.22},"geometry":{"type":"Point","coordinates":[105.264421,-5.411932]}},
+{"type":"Feature","properties":{"NAMOBJ":"TANJUNGSENANG","Kecamatan":"Tanjung Senang","total_dbd_2019_2023":211,"rata2_dbd":42.2,"rata2_ir":73.4},"geometry":{"type":"Point","coordinates":[105.270665,-5.357589]}},
+{"type":"Feature","properties":{"NAMOBJ":"TELUKBETUNG BARAT","Kecamatan":"Teluk Betung Barat","total_dbd_2019_2023":132,"rata2_dbd":26.4,"rata2_ir":76.29},"geometry":{"type":"Point","coordinates":[105.236004,-5.445202]}},
+{"type":"Feature","properties":{"NAMOBJ":"TELUKBETUNG SELATAN","Kecamatan":"Teluk Betung Selatan","total_dbd_2019_2023":74,"rata2_dbd":14.8,"rata2_ir":34.4},"geometry":{"type":"Point","coordinates":[105.257307,-5.440869]}},
+{"type":"Feature","properties":{"NAMOBJ":"TELUKBETUNG TIMUR","Kecamatan":"Teluk Betung Timur","total_dbd_2019_2023":90,"rata2_dbd":18.0,"rata2_ir":34.3},"geometry":{"type":"Point","coordinates":[105.237944,-5.47056]}},
+{"type":"Feature","properties":{"NAMOBJ":"TELUKBETUNG UTARA","Kecamatan":"Teluk Betung Utara","total_dbd_2019_2023":195,"rata2_dbd":39.0,"rata2_ir":71.87},"geometry":{"type":"Point","coordinates":[105.264486,-5.435689]}},
+{"type":"Feature","properties":{"NAMOBJ":"WAYHALIM","Kecamatan":"Way Halim","total_dbd_2019_2023":308,"rata2_dbd":61.6,"rata2_ir":85.74},"geometry":{"type":"Point","coordinates":[105.276953,-5.390011]}}
+]
+}
