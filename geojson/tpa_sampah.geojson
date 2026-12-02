@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "tpa_sampah",
+"xy_coordinate_resolution": 1e-06,
+"features": [
+{"type":"Feature","properties":{"NAMOBJ":"Tempat Pembuangan Akhir Sampah Bandarlampung","REMARK":"Tempat Pembuangan Akhir Sampah","kecamatan":"Teluk Betung Timur"},"geometry":{"type":"Point","coordinates":[105.241166,-5.457614]}}
+]
+}

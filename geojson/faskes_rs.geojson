@@ -1,0 +1,31 @@
+{
+"type": "FeatureCollection",
+"name": "faskes_rs",
+"xy_coordinate_resolution": 1e-06,
+"features": [
+{"type":"Feature","properties":{"NAMOBJ":"Balai Pengobatan Lanal Lampung","REMARK":"Rumah Sakit Khusus","kecamatan":"Panjang"},"geometry":{"type":"Point","coordinates":[105.324885,-5.480107]}},
+{"type":"Feature","properties":{"NAMOBJ":"Rumah Sakit Ibu dan Anak Restu Bunda","REMARK":"Rumah Sakit Umum","kecamatan":"Teluk Betung Selatan"},"geometry":{"type":"Point","coordinates":[105.256594,-5.44741]}},
+{"type":"Feature","properties":{"NAMOBJ":"Kantor PMI Lampung","REMARK":"Rumah Sakit Khusus","kecamatan":"Teluk Betung Selatan"},"geometry":{"type":"Point","coordinates":[105.267039,-5.442533]}},
+{"type":"Feature","properties":{"NAMOBJ":"Rumah Sakit Ibu dan Anak Santa Anna Bandarlampung","REMARK":"Rumah Sakit Umum","kecamatan":"Teluk Betung Selatan"},"geometry":{"type":"Point","coordinates":[105.267662,-5.442386]}},
+{"type":"Feature","properties":{"NAMOBJ":"Rumah Sakit Umum Daerah Dr A Dadi Tjokrodipo Bandarlampung","REMARK":"Rumah Sakit Umum","kecamatan":"Teluk Betung Utara"},"geometry":{"type":"Point","coordinates":[105.252392,-5.436485]}},
+{"type":"Feature","properties":{"NAMOBJ":"Rumah Sakit Assyifa Bandarlampung","REMARK":"Rumah Sakit Umum","kecamatan":"Enggal"},"geometry":{"type":"Point","coordinates":[105.270983,-5.429784]}},
+{"type":"Feature","properties":{"NAMOBJ":"Rumah Sakit Bumiwaras","REMARK":"Rumah Sakit Umum","kecamatan":"Tanjung Karang Pusat"},"geometry":{"type":"Point","coordinates":[105.250777,-5.424948]}},
+{"type":"Feature","properties":{"NAMOBJ":"Rumah Sakit Dwi Laras Bandarlampung","REMARK":"Rumah Sakit Umum","kecamatan":"Tanjung Karang Pusat"},"geometry":{"type":"Point","coordinates":[105.250922,-5.424769]}},
+{"type":"Feature","properties":{"NAMOBJ":"Rumah Sakit Ibu dan Anak Mutiara Putri","REMARK":"Rumah Sakit Umum","kecamatan":"Enggal"},"geometry":{"type":"Point","coordinates":[105.262504,-5.422932]}},
+{"type":"Feature","properties":{"NAMOBJ":"Kantor PMI Bandarlampung","REMARK":"Rumah Sakit Khusus","kecamatan":"Enggal"},"geometry":{"type":"Point","coordinates":[105.262876,-5.420484]}},
+{"type":"Feature","properties":{"NAMOBJ":"Rumah Sakit Bersalin Anugerah Medika Lampung","REMARK":"Rumah Sakit Khusus","kecamatan":"Enggal"},"geometry":{"type":"Point","coordinates":[105.260442,-5.419756]}},
+{"type":"Feature","properties":{"NAMOBJ":"Rumah Sakit Graha Husada Tanjungagungraya","REMARK":"Rumah Sakit Umum","kecamatan":"Kedamaian"},"geometry":{"type":"Point","coordinates":[105.267498,-5.413538]}},
+{"type":"Feature","properties":{"NAMOBJ":"Rumah Sakit Bersalin Xaverius Bandarlampung","REMARK":"Rumah Sakit Khusus","kecamatan":"Tanjung Karang Pusat"},"geometry":{"type":"Point","coordinates":[105.257545,-5.404945]}},
+{"type":"Feature","properties":{"NAMOBJ":"Rumah Sakit Umum Daerah Abdul Moeloek Lampung","REMARK":"Rumah Sakit Umum","kecamatan":"Kedaton"},"geometry":{"type":"Point","coordinates":[105.258927,-5.402926]}},
+{"type":"Feature","properties":{"NAMOBJ":"Rumah Sakit Tingkat IV Bandarlampung","REMARK":"Rumah Sakit Umum","kecamatan":"Kedaton"},"geometry":{"type":"Point","coordinates":[105.258649,-5.401761]}},
+{"type":"Feature","properties":{"NAMOBJ":"Kantor PMI Lampung","REMARK":"Rumah Sakit Khusus","kecamatan":"Kedaton"},"geometry":{"type":"Point","coordinates":[105.257649,-5.400732]}},
+{"type":"Feature","properties":{"NAMOBJ":"Rumah Sakit Ibu dan Anak Betik Hati","REMARK":"Rumah Sakit Umum","kecamatan":"Way Halim"},"geometry":{"type":"Point","coordinates":[105.266017,-5.394112]}},
+{"type":"Feature","properties":{"NAMOBJ":"Rumah Sakit Ibu dan Anak Sinta Langkapura","REMARK":"Rumah Sakit Umum","kecamatan":"Langkapura"},"geometry":{"type":"Point","coordinates":[105.226498,-5.392555]}},
+{"type":"Feature","properties":{"NAMOBJ":"Rumah Sakit Advent Bandarlampung","REMARK":"Rumah Sakit Umum","kecamatan":"Kedaton"},"geometry":{"type":"Point","coordinates":[105.262127,-5.392094]}},
+{"type":"Feature","properties":{"NAMOBJ":"Rumah Sakit Urip Sumoharjo","REMARK":"Rumah Sakit Umum","kecamatan":"Way Halim"},"geometry":{"type":"Point","coordinates":[105.276595,-5.39109]}},
+{"type":"Feature","properties":{"NAMOBJ":"Pusat Kesehatan Hewan Bandarlampung","REMARK":"Rumah Sakit Khusus","kecamatan":"Kemiling"},"geometry":{"type":"Point","coordinates":[105.217798,-5.390625]}},
+{"type":"Feature","properties":{"NAMOBJ":"Rumah Sakit Imanuel Bandarlampung","REMARK":"Rumah Sakit Umum","kecamatan":"Sukarame"},"geometry":{"type":"Point","coordinates":[105.287551,-5.386028]}},
+{"type":"Feature","properties":{"NAMOBJ":"Pelayanan dan Rehabilitasi Sosial Penyandang Cacat","REMARK":"Rumah Sakit Khusus","kecamatan":"Kemiling"},"geometry":{"type":"Point","coordinates":[105.221577,-5.383106]}},
+{"type":"Feature","properties":{"NAMOBJ":"Rumah Sakit Bhayangkari Polda Lampung","REMARK":"Rumah Sakit Umum","kecamatan":"Rajabasa"},"geometry":{"type":"Point","coordinates":[105.224263,-5.37405]}}
+]
+}
